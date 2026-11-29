@@ -73,6 +73,7 @@ P("skincare", "Toner pad Abib", "seal", 460, 230,"https://down-vn.img.suserconte
 P("skincare", "Serum Chống Lão Hóa giúp Dưỡng Ẩm Kans", "seal", 340, 170,"https://down-vn.img.susercontent.com/file/sg-11134201-8258m-murbccpkvtole8.webp");
 P("skincare", "Serum dưỡng sáng mờ thâm Repiel", "seal", 380, 190,"https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mu4bdh6zyxaf3c.webp");
 P("skincare", "Serum dưỡng ẩm sáng da Abib", "seal", 420, 210,"https://www.guardian.com.vn/media/catalog/product/cache/207e23213cf636ccdef205098cf3c8a3/c/o/copy_of_h_nh_nh_listing_5__10.png");
+P("skincare", "Serum Timeless Vitamin B5 HA Cấp Ẩm Làm Dịu Và Phục Hồi Da", "seal", 420, 210,"https://down-vn.img.susercontent.com/file/sg-11134201-822zv-mhvuf4f1jdhi5c.webp");
 P("skincare", "Serum phục hồi Chando (mới)", "seal", 1075, 500,"https://down-vn.img.susercontent.com/file/vn-11134201-7ra0g-m9qu3nz7iatgb8.webp");
 P("skincare", "Serum Innisfree", "seal", 620, 310,"https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mnw7hwkck9ad59@resize_w900_nl.webp");
 P("skincare", "Serum trị mụn Trioderma", "seal", 345, 170,"https://down-vn.img.susercontent.com/file/vn-11134207-820l4-mf7yagrvf30s38.webp");
@@ -145,6 +146,7 @@ P("nen", "Phấn phủ Judydoll", "test", 180, 90,"https://down-vn.img.susercont
 P("nen", "Phấn Nén MURMURMUSE", "test", 260, 130,"https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-munag2srqo7ad4.webp");
 P("nen", "Phấn phủ Colorkey", "seal", 290, 145,"https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mlhs6fwwp8njcb.webp");
 P("nen", "Phấn phủ Meiking", "seal", 250, 125,"https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mt4mvfxz32tmcc.webp");
+P("nen", "Phấn Phủ Bột Ngọc Trai Trang Điểm, Dưỡng Da Mịn Màng Phấn Nụ Hoàng Cung 5g", "seal", 200, 100,"https://down-vn.img.susercontent.com/file/vn-11134207-7ra0g-m7w1bwl1zdda48.webp");
 P("nen", "Phấn phủ Carslan", "test", 350, 175,"https://down-vn.img.susercontent.com/file/vn-11134201-81ztc-mtg76u9gyvi9cc.webp");
 P("nen", "Phấn phủ Mooekiss", "seal", 160, 80,"https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-muixzt3fpede10.webp");
 P("nen", "Phấn phủ Focallure", "seal", 63, 30,"https://down-vn.img.susercontent.com/file/vn-11134207-7ras8-m2d89jvs04vo2d.webp");
@@ -160,7 +162,6 @@ P("ma", "Má hồng Chéeryep", "test", 350, 160,"https://down-vn.img.suserconte
 P("ma", "Má hồng Timage", "seal", 290, 145,"https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mqyjm98exrm417.webp");
 P("ma", "Má hồng Menow", "test", 100, 50,"https://down-vn.img.susercontent.com/file/vn-11134207-7ra0g-m767fted614od5.webp");
 P("ma", "Phấn má dạng kem AFTERFIVE", "test", 100, 50,"https://down-vn.img.susercontent.com/file/vn-11134207-7ra0g-m767fted614od5.webp");
-P("ma", "Má hồng JOOCYEE", "test", 300, 150,"https://down-vn.img.susercontent.com/file/sg-11134201-82595-muwxddp9io7972.webp");
 P("ma", "Má hồng SHEGLAM", "test", 140, 70,"https://down-vn.img.susercontent.com/file/cn-11134207-820l4-mthm3z8adjwn31.webp");
 P("ma", "Má hồng Judydoll mini", "seal", 100, 50,"https://down-vn.img.susercontent.com/file/vn-11134207-7ras8-mc3eaj1d3ib663.webp");
 P("ma", "Má hồng Focallure", "test", 154, 76,"https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mun9mzbbve2u5f.webp");
@@ -221,6 +222,5 @@ P("khac", "Xịt mọc tóc Lab On Hair", "seal", 160, 80,"https://down-vn.img.s
 P("khac", "TINH DẦU DƯỠNG TÓC CHUẨN SALON KARSILK", "test", 200, 100,"https://down-vn.img.susercontent.com/file/vn-11134207-820l4-mj5cs9t9o5q8ef@resize_w900_nl.webp");
 P("khac", "Serum dưỡng tóc Dove", "seal", 250, 125,"https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mlg3ew5f9n2n58.webp");
 P("khac", "Sữa tắm Purité", "seal", 200, 100,"https://down-vn.img.susercontent.com/file/vn-11134207-7ra0g-m6pb5ruw10ewab.webp");
-P("khac", "Sữa tắm Dove", "seal", 280, 140,"https://www.guardian.com.vn/media/catalog/product/cache/207e23213cf636ccdef205098cf3c8a3/b/z/bzu_bzu_guardian_vi_t_nam_4__1.png");
 P("khac", "Muối tắm Baresoul", "seal", 232, 116,"https://down-vn.img.susercontent.com/file/vn-11134207-7ras8-m2nal91kgtdmd3.webp");
 P("khac", "Túi Bagsmart", "seal", 600, 300,"https://down-vn.img.susercontent.com/file/cn-11134207-820l4-mk0ng0ksnbwo5d.webp");
