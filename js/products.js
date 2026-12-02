@@ -84,6 +84,7 @@ P("skincare", "Kem dưỡng kép Retinol Some By Mi", "test", 420, 200,"https://
 P("skincare", "Kem mắt Retinol Some By Mi", "test", 400, 200,"https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mtrqwu1p143k2c.webp");
 P("skincare", "Kem dưỡng sáng da chống nắng Olay", "test", 750, 350,"https://www.guardian.com.vn/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/3/0/3031663_1_.png");
 P("skincare", "Kem dưỡng Dr.Pong", "seal", 150, 75,"https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mrfa32qazev8d0.webp");
+P("skincare", "Kem phục hồi da tổn thương và ngăn ngừa sẹo Bioderma Cicabio Crème+", "seal", 395, 194,"https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mtqe4ul8543r0b.webp");
 P("skincare", "Kem băng trà xanh Innisfree", "seal", 570, 270,"https://down-vn.img.susercontent.com/file/sg-11134275-824jg-mf20uk74a87g6f.webp");
 P("skincare", "Kem dưỡng mochi Garnier", "test", 193, 96,"https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mncqr0txb5z6e0.webp");
 P("skincare", "Kem dưỡng Cerave cho da khô 50ml", "test", 250, 125,"https://down-vn.img.susercontent.com/file/vn-11134201-7ra0g-m7fvisi6vkrc6b.webp");
