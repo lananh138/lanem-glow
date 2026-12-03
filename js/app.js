@@ -1,7 +1,11 @@
 /* ============================================================
-   LOGIC CỦA TRANG WEB (hiển thị sản phẩm, lọc, giỏ hàng)
+   LOGIC CỦA TRANG WEB (hiển thị sản phẩm, lọc, ghi chú danh sách quan tâm)
    Thông thường bạn KHÔNG cần sửa file này.
    Đổi SĐT / link mạng xã hội ở phần CONFIG bên dưới.
+
+   enableList:
+     true  = khách có thể "Ghi chú món này" rồi sao chép danh sách gửi Zalo/FB
+     false = tắt hẳn ghi chú, chỉ còn nút "Hỏi qua Zalo" (web thuần giới thiệu)
    ============================================================ */
 
 const CONFIG = {
@@ -9,6 +13,7 @@ const CONFIG = {
   zalo: "https://zalo.me/0384940597",
   facebook: "https://www.facebook.com/lannnnanhhhh",
   tiktok: "https://www.tiktok.com/@lananh113388",
+  enableList: true,
 };
 
 const EMOJI = {
@@ -18,10 +23,16 @@ const EMOJI = {
 
 const $ = (s) => document.querySelector(s);
 const money = (n) => n.toLocaleString("vi-VN") + "đ";
+const statusText = (p) => (p.status === "seal" ? "Nguyên seal" : "Test 1 lần");
+
+if (!CONFIG.enableList) document.body.classList.add("no-list");
 
 let state = { cat: "all", q: "", status: "all", sort: "default" };
-let cart = [];
-try { cart = JSON.parse(localStorage.getItem("lanem_cart") || "[]"); } catch (e) { cart = []; }
+
+/* Danh sách quan tâm: lưu TÊN sản phẩm (không lưu số thứ tự) để thêm/xóa sản phẩm không làm lệch */
+let list = [];
+try { list = JSON.parse(localStorage.getItem("lanem_list") || "[]"); } catch (e) { list = []; }
+if (!Array.isArray(list)) list = [];
 
 /* ---------- Tabs danh mục ---------- */
 function renderTabs() {
@@ -66,24 +77,24 @@ function bỏDấu(s) {
 
 function getFiltered() {
   const q = bỏDấu(state.q.trim());
-  let list = PRODUCTS.filter((p) =>
+  let items = PRODUCTS.filter((p) =>
     (state.cat === "all" || p.cat === state.cat) &&
     (state.status === "all" || p.status === state.status) &&
     (!q || bỏDấu(p.name).includes(q))
   );
-  if (state.sort === "asc") list.sort((a, b) => (a.sale ?? 1e12) - (b.sale ?? 1e12));
-  if (state.sort === "desc") list.sort((a, b) => (b.sale ?? -1) - (a.sale ?? -1));
-  return list;
+  if (state.sort === "asc") items.sort((a, b) => (a.sale ?? 1e12) - (b.sale ?? 1e12));
+  if (state.sort === "desc") items.sort((a, b) => (b.sale ?? -1) - (a.sale ?? -1));
+  return items;
 }
 
 function renderGrid() {
-  const list = getFiltered();
-  $("#resultCount").textContent = `${list.length} sản phẩm`;
-  if (!list.length) {
-    $("#grid").innerHTML = `<div class="empty">Không tìm thấy sản phẩm 😢<br>Nhắn mình, biết đâu còn hàng chưa kịp đăng nè!</div>`;
+  const items = getFiltered();
+  $("#resultCount").textContent = `${items.length} sản phẩm`;
+  if (!items.length) {
+    $("#grid").innerHTML = `<div class="empty">Không tìm thấy sản phẩm 😢<br>Nhắn mình, biết đâu còn món chưa kịp đăng nè!</div>`;
     return;
   }
-  $("#grid").innerHTML = list.map((p) => {
+  $("#grid").innerHTML = items.map((p) => {
     const off = p.orig && p.sale && p.sale < p.orig ? Math.round((1 - p.sale / p.orig) * 100) : 0;
     const emoji = EMOJI[p.cat] || "🎀";
     const thumb = p.img
@@ -92,80 +103,83 @@ function renderGrid() {
     const price = p.sale
       ? `<b>${money(p.sale)}</b>${p.orig && p.orig !== p.sale ? `<s>${money(p.orig)}</s>` : ""}`
       : `<b>Liên hệ</b>`;
+    const action = CONFIG.enableList
+      ? (list.includes(p.name)
+          ? `<button class="add on" data-note="${p.id}">✓ Đã ghi chú</button>`
+          : `<button class="add" data-note="${p.id}">📝 Ghi chú món này</button>`)
+      : `<a class="ask" href="${CONFIG.zalo}" target="_blank" rel="noopener">💬 Hỏi qua Zalo</a>`;
     return `
       <article class="card">
         <div class="thumb">${thumb}
-          <span class="badge ${p.status}">${p.status === "seal" ? "Nguyên seal" : "Test 1 lần"}</span>
+          <span class="badge ${p.status}">${statusText(p)}</span>
           ${off ? `<span class="off">-${off}%</span>` : ""}
         </div>
         <div class="info">
           <h3>${p.name}</h3>
           <div class="price">${price}</div>
-          <div class="actions">
-            <button class="add" data-add="${p.id}">+ Thêm vào giỏ</button>
-          </div>
+          <div class="actions">${action}</div>
         </div>
       </article>`;
   }).join("");
 }
 
-/* ---------- Giỏ hàng ---------- */
-function saveCart() {
-  try { localStorage.setItem("lanem_cart", JSON.stringify(cart)); } catch (e) {}
-  renderCart();
+/* ---------- Danh sách quan tâm ---------- */
+function saveList() {
+  try { localStorage.setItem("lanem_list", JSON.stringify(list)); } catch (e) {}
+  renderList();
+  renderGrid();
 }
 
-function addToCart(id) {
-  const row = cart.find((r) => r.id === id);
-  if (row) row.qty++; else cart.push({ id, qty: 1 });
-  saveCart();
-  const el = $("#cartCount");
-  el.classList.remove("bump"); void el.offsetWidth; el.classList.add("bump");
-  toast("Đã thêm vào giỏ 💕");
+function toggleNote(id) {
+  const p = PRODUCTS.find((x) => x.id === id);
+  if (!p) return;
+  if (list.includes(p.name)) {
+    list = list.filter((n) => n !== p.name);
+    toast("Đã bỏ khỏi danh sách");
+  } else {
+    list.push(p.name);
+    const el = $("#listCount");
+    el.classList.remove("bump"); void el.offsetWidth; el.classList.add("bump");
+    toast("Đã ghi chú 💕");
+  }
+  saveList();
 }
 
-function changeQty(id, d) {
-  const row = cart.find((r) => r.id === id);
-  if (!row) return;
-  row.qty += d;
-  if (row.qty <= 0) cart = cart.filter((r) => r.id !== id);
-  saveCart();
+function removeNote(id) {
+  const p = PRODUCTS.find((x) => x.id === id);
+  if (!p) return;
+  list = list.filter((n) => n !== p.name);
+  saveList();
 }
 
-function cartLines() {
-  return cart.map((r) => ({ p: PRODUCTS.find((x) => x.id === r.id), qty: r.qty })).filter((x) => x.p);
+function listProducts() {
+  return list.map((n) => PRODUCTS.find((x) => x.name === n)).filter(Boolean);
 }
 
-function renderCart() {
-  const lines = cartLines();
-  $("#cartCount").textContent = lines.reduce((s, l) => s + l.qty, 0);
-  if (!lines.length) {
-    $("#cartItems").innerHTML = `<div class="cart-empty">Giỏ hàng đang trống 🛍️</div>`;
-    $("#cartTotal").textContent = "0đ";
+function renderList() {
+  const items = listProducts();
+  $("#listCount").textContent = items.length;
+  if (!items.length) {
+    $("#listItems").innerHTML = `<div class="cart-empty">Chưa có món nào được ghi chú 📝</div>`;
     return;
   }
-  $("#cartItems").innerHTML = lines.map(({ p, qty }) => `
+  $("#listItems").innerHTML = items.map((p) => `
     <div class="cart-row">
-      <div class="nm">${p.name}<div class="pr">${p.sale ? money(p.sale) : "Liên hệ"} · ${p.status === "seal" ? "Nguyên seal" : "Test 1 lần"}</div></div>
-      <div class="qty">
-        <button data-dec="${p.id}">−</button><span>${qty}</span><button data-inc="${p.id}">+</button>
-      </div>
+      <div class="nm">${p.name}<div class="pr">Giá tham khảo: ${p.sale ? money(p.sale) : "Liên hệ"} · ${statusText(p)}</div></div>
+      <button class="rm" data-rm="${p.id}" aria-label="Bỏ món này">✕</button>
     </div>`).join("");
-  const total = lines.reduce((s, l) => s + (l.p.sale || 0) * l.qty, 0);
-  $("#cartTotal").textContent = money(total);
 }
 
-function orderText() {
-  const lines = cartLines();
-  const total = lines.reduce((s, l) => s + (l.p.sale || 0) * l.qty, 0);
+function listText() {
+  const items = listProducts();
   return (
-    "Chào Lan Anh, mình muốn mua:\n" +
-    lines.map((l, i) => `${i + 1}. ${l.p.name} (${l.p.status === "seal" ? "nguyên seal" : "test 1 lần"}) x${l.qty} - ${l.p.sale ? money(l.p.sale) : "liên hệ"}`).join("\n") +
-    `\nTạm tính: ${money(total)}\nBạn tư vấn giúp mình nhé!`
+    "Chào Lan Anh, mình đang quan tâm các sản phẩm sau, bạn tư vấn giúp mình nhé:\n" +
+    items.map((p, i) => `${i + 1}. ${p.name} (${statusText(p).toLowerCase()}) - giá tham khảo trên web: ${p.sale ? money(p.sale) : "liên hệ"}`).join("\n") +
+    "\nCảm ơn bạn!"
   );
 }
 
-function openCart(open) {
+function openList(open) {
   $("#drawer").classList.toggle("open", open);
   $("#overlay").classList.toggle("show", open);
 }
@@ -183,31 +197,30 @@ document.addEventListener("click", (e) => {
   const t = e.target.closest("button, a");
   if (!t) return;
   if (t.dataset.cat) { state.cat = t.dataset.cat; renderTabs(); renderGrid(); }
-  if (t.dataset.add) addToCart(+t.dataset.add);
-  if (t.dataset.inc) changeQty(+t.dataset.inc, 1);
-  if (t.dataset.dec) changeQty(+t.dataset.dec, -1);
+  if (t.dataset.note) toggleNote(+t.dataset.note);
+  if (t.dataset.rm) removeNote(+t.dataset.rm);
   if (t.closest("#navLinks")) $("#navLinks").classList.remove("open");
 });
 
 $("#search").addEventListener("input", (e) => { state.q = e.target.value; renderGrid(); });
 $("#statusFilter").addEventListener("change", (e) => { state.status = e.target.value; renderGrid(); });
 $("#sortBy").addEventListener("change", (e) => { state.sort = e.target.value; renderGrid(); });
-$("#cartBtn").addEventListener("click", () => openCart(true));
-$("#closeCart").addEventListener("click", () => openCart(false));
-$("#overlay").addEventListener("click", () => openCart(false));
+$("#listBtn").addEventListener("click", () => openList(true));
+$("#closeList").addEventListener("click", () => openList(false));
+$("#overlay").addEventListener("click", () => openList(false));
 $("#burger").addEventListener("click", () => $("#navLinks").classList.toggle("open"));
-$("#clearCart").addEventListener("click", () => { cart = []; saveCart(); });
+$("#clearList").addEventListener("click", () => { list = []; saveList(); });
 
-$("#copyOrder").addEventListener("click", async () => {
-  if (!cartLines().length) return toast("Giỏ hàng đang trống nè");
-  const text = orderText();
-  try { await navigator.clipboard.writeText(text); toast("Đã sao chép đơn! Dán vào Zalo nhé 💕"); }
-  catch (err) { prompt("Sao chép đơn hàng này rồi gửi cho mình nhé:", text); }
+$("#copyList").addEventListener("click", async () => {
+  if (!listProducts().length) return toast("Chưa có món nào được ghi chú");
+  const text = listText();
+  try { await navigator.clipboard.writeText(text); toast("Đã sao chép! Dán vào Zalo nhé 💕"); }
+  catch (err) { prompt("Sao chép danh sách này rồi gửi cho mình nhé:", text); }
   setTimeout(() => window.open(CONFIG.zalo, "_blank"), 600);
 });
 
 /* Đổi "active" trên menu khi cuộn */
-const sections = ["top", "san-pham", "ve-minh", "cach-mua"];
+const sections = ["top", "san-pham", "ve-minh", "lien-he"];
 window.addEventListener("scroll", () => {
   let cur = "top";
   sections.forEach((id) => {
@@ -218,4 +231,4 @@ window.addEventListener("scroll", () => {
 }, { passive: true });
 
 $("#year").textContent = new Date().getFullYear();
-renderTabs(); renderGrid(); renderCart();
+renderTabs(); renderGrid(); renderList();

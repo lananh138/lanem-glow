@@ -223,6 +223,25 @@ footer a { color: var(--pink-dark); font-weight: 600; }
 }
 .toast.show { opacity: 1; transform: translate(-50%, 0); }
 
+/* Ghi chú danh sách quan tâm (thay cho giỏ hàng) */
+.notice {
+  max-width: 820px; margin: 0 auto 22px; background: #fff; border: 2px dashed #f4d5de;
+  border-radius: 16px; padding: 12px 18px; font-size: 14px; color: var(--muted); text-align: center;
+}
+.notice b { color: var(--pink-dark); }
+.add.on { background: var(--pink-soft); color: var(--pink-dark); border: 2px solid var(--pink); padding: 9px; }
+.ask {
+  flex: 1; display: grid; place-items: center; border: 2px solid var(--pink); color: var(--pink-dark);
+  font-weight: 600; padding: 9px; border-radius: 12px; font-size: 14px; background: #fff;
+}
+.ask:hover { background: var(--pink-soft); }
+.rm { background: none; border: 0; color: var(--muted); font-size: 18px; padding: 4px 8px; }
+.rm:hover { color: #d9434e; }
+.disclaimer { font-size: 12px; color: var(--muted); max-width: 640px; margin: 10px auto 0; }
+.no-list .list-only { display: none !important; }
+.no-list-only { display: none; }
+.no-list .no-list-only { display: block; color: var(--muted); margin-top: 8px; }
+
 /* Mobile */
 @media (max-width: 860px) {
   .topbar { padding: 8px 18px; }
