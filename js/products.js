@@ -124,6 +124,7 @@ P("nen", "Kem nền Loreal", "test", 330, 165,"https://down-vn.img.susercontent.
 P("nen", "Kem nền Perfect Diary", "seal", 257, 128,"https://down-vn.img.susercontent.com/file/sg-11134201-7rd56-lx7uq03gzux4d6@resize_w900_nl.webp");
 P("nen", "Kem lót Ositree", "seal", 200, 100,"https://cdn.chiaki.vn/unsafe/0x960/left/top/smart/filters:quality(75)/https://s3-images.chiaki.vn/seller/1768819241300/cloud-image-1768819241300-2.png");
 P("nen", "Kem lót Hoa Tây Tử", "test", 720, 360,"https://down-vn.img.susercontent.com/file/cn-11134207-820l4-mq35w4hzqh3i94.webp");
+P("nen", "Kem lót trang điểm ZYVIA dạng thỏi kèm cọ", "seal", 200, 100,"https://down-vn.img.susercontent.com/file/cn-11134207-820l4-msp0ifgz8w74a3.webp");
 P("nen", "Kem lót Mistine", "seal", 220, 110,"https://down-vn.img.susercontent.com/file/cn-11134207-820l4-mtnlinbewnb575.webp");
 P("nen", "Kem lót FunnyElves", "seal", 340, 170,"https://down-vn.img.susercontent.com/file/cn-11134207-820l4-mmnhkchqgv7m02.webp");
 P("nen", "Kem lót Focallure", "seal", 160, 160,"https://down-vn.img.susercontent.com/file/cn-11134207-7ras8-m48oo18g5a8p45.webp");
@@ -148,7 +149,6 @@ P("nen", "Phấn Nén MURMURMUSE", "test", 260, 130,"https://down-vn.img.suserco
 P("nen", "Phấn phủ Colorkey", "seal", 290, 145,"https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mlhs6fwwp8njcb.webp");
 P("nen", "Phấn phủ Meiking", "seal", 250, 125,"https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mt4mvfxz32tmcc.webp");
 P("nen", "Phấn Phủ Bột Ngọc Trai Trang Điểm, Dưỡng Da Mịn Màng Phấn Nụ Hoàng Cung 5g", "seal", 200, 100,"https://down-vn.img.susercontent.com/file/vn-11134207-7ra0g-m7w1bwl1zdda48.webp");
-P("nen", "Phấn phủ Carslan", "test", 350, 175,"https://down-vn.img.susercontent.com/file/vn-11134201-81ztc-mtg76u9gyvi9cc.webp");
 P("nen", "Phấn phủ Mooekiss", "seal", 160, 80,"https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-muixzt3fpede10.webp");
 P("nen", "Phấn phủ Focallure", "seal", 63, 30,"https://down-vn.img.susercontent.com/file/vn-11134207-7ras8-m2d89jvs04vo2d.webp");
 P("nen", "Phấn phủ Timephoria", "test", 280, 140,"https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-msywcnslbtoie7.webp");
@@ -160,7 +160,6 @@ P("ma", "Má hồng cushion Into You", "test", 256, 125,"https://down-vn.img.sus
 P("ma", "Má hồng Romantic Beauty", "seal", 146, 73,"https://down-vn.img.susercontent.com/file/cn-11134207-820l4-mubw2c3tq5mqb8.webp");
 P("ma", "Má hồng Mooekiss", "test", 140, 70,"https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-msqu35whnkeg15.webp");
 P("ma", "Má hồng Chéeryep", "test", 350, 160,"https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mododux48s254d.webp");
-P("ma", "Má hồng Timage", "seal", 290, 145,"https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mqyjm98exrm417.webp");
 P("ma", "Má hồng Menow", "test", 100, 50,"https://down-vn.img.susercontent.com/file/vn-11134207-7ra0g-m767fted614od5.webp");
 P("ma", "Phấn má dạng kem AFTERFIVE", "test", 100, 50,"https://down-vn.img.susercontent.com/file/vn-11134207-7ra0g-m767fted614od5.webp");
 P("ma", "Má hồng SHEGLAM", "test", 140, 70,"https://down-vn.img.susercontent.com/file/cn-11134207-820l4-mthm3z8adjwn31.webp");
