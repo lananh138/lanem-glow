@@ -49,17 +49,14 @@ function P(cat, name, status, orig, sale, extra) {
 
 /* ---------- TẨY TRANG & RỬA MẶT ---------- */
 P("lamsach", "Nước tẩy trang Judydoll", "seal", 180, 90,"https://down-vn.img.susercontent.com/file/sg-11134201-825at-muop60cvfw8w49.webp");
-P("lamsach", "Nước tẩy trang Eucerin", "seal", 330, 165,"https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mpaclxaqz0nhda@resize_w450_nl.webp");
 P("lamsach", "Nước tẩy trang Colorkey", "seal", 180, 90,"https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mpnkif3i4phccd.webp");
 P("lamsach", "Sữa rửa mặt Cỏ Cây Hoa Lá", "seal", 294, 145,"https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mu4cttzuvtab79.webp");
 P("lamsach", "Sữa Rửa Mặt Cho Da Nhạy Cảm Eucerin", "seal", 230, 115,"https://cdn.hstatic.net/products/1000006063/eshop_2026_v3-25_63e190f68169479fb94ebdb86ca94847_1024x1024.jpg");
 P("lamsach", "Gel Rửa Mặt Sạch Thoáng Simple Purify", "seal", 230, 115,"https://www.guardian.com.vn/media/catalog/product/cache/207e23213cf636ccdef205098cf3c8a3/3/0/3032654.jpg");
 P("lamsach", "Sữa Rửa Mặt Cám Gạo", "seal", 180, 90,"https://down-vn.img.susercontent.com/file/vn-11134207-820l4-mjdxb3lfbj0n8f.webp");
 P("lamsach", "Sữa rửa mặt Sắc Ngọc Khang", "seal", 100, 50,"https://down-vn.img.susercontent.com/file/vn-11134207-7ras8-mcitrzjs615of5.webp");
-P("lamsach", "Sữa rửa mặt Retolab", "seal", 180, 90,"https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-monqc3rfz8cr6f.webp");
 P("lamsach", "Sữa rửa mặt Colorkey", "seal", 129, 60,"https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mqzzd1hlj37q06.webp");
 P("lamsach", "Sáp tẩy trang M.Len Diary", "seal", 237, 118,"https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mqhakcy58vtae2.webp");
-P("lamsach", "Sáp tẩy trang L'Adore Colors", "test", 230, 115,"https://down-vn.img.susercontent.com/file/cn-11134207-820l4-mrqsycw0lgqq7d.webp");
 P("lamsach", "Sáp tẩy trang Ucanbe", "seal", 180, 90,"https://down-vn.img.susercontent.com/file/vn-11134207-820l4-mfpbgqpn9oncd3.webp");
 P("lamsach", "Sáp tẩy trang Ositree", "seal", 225, 112,"https://down-vn.img.susercontent.com/file/cn-11134207-820l4-mundayl8b4lfa3.webp");
 
@@ -97,7 +94,6 @@ P("chongnang", "Kem Chống Nắng Eucerin", "seal", 404, 200,"https://img.oneli
 P("chongnang", "Kem Chống Nắng innisfree ", "seal", 420, 210,"https://down-vn.img.susercontent.com/file/vn-11134201-7ra0g-m8ppn0k0vkw236.webp");
 P("chongnang", "Bioré UV Aqua Rich", "seal", 200, 100,"https://biorevietnam.vn/wp-content/uploads/2023/08/2-1.png");
 P("chongnang", "Serum chống nắng La Roche-Posay", "test", 520, 250,"https://www.guardian.com.vn/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/l/a/larocheposay-product-sun-anthelios-uvair_serum_sunscreen-spf50_50ml-3337875932349-atf-pim-packshot_front.jpg");
-P("chongnang", "Kem chống nắng La Roche-Posay", "seal", 520, 250,"https://cdn.nhathuoclongchau.com.vn/unsafe/768x0/filters:quality(90):format(webp)/lrp_anthelios_uvmune_400_oil_gel_cream_ap_bottle_packshot_front_f43835fdee.png");
 P("chongnang", "Gel Chống Nắng Màng Nước Dưỡng Ẩm Bioré Uv Aqua Rich Watery Gel SPF50+ PA++++", "seal", 260, 130,"https://www.guardian.com.vn/media/catalog/product/cache/207e23213cf636ccdef205098cf3c8a3/b/z/bzu_bzuguardian_vi_t_nam_19__3.png");
 P("chongnang", "Kem chống nắng Medicube", "test", 390, 195,"https://img.lazcdn.com/g/p/b4821ff3523559a71e8b3c425743fd75.jpg_720x720q80.jpg_.webp");
 P("chongnang", "Kem chống nắng Ositree", "test", 312, 156,"https://down-vn.img.susercontent.com/file/cn-11134207-820l4-mmfs3plwfncw32.webp");
@@ -107,7 +103,6 @@ P("chongnang", "Kem chống nắng Dear Klairs", "test", 300, 150,"https://media
 P("chongnang", "Kem chống nắng Meiking", "test", 250, 125,"https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mt9h6fkrf66gd6.webp");
 P("chongnang", "Kem chống nắng Cerave", "seal", 340, 170,"https://www.guardian.com.vn/media/catalog/product/cache/207e23213cf636ccdef205098cf3c8a3/c/o/copy_of_h_nh_nh_listing_89__1.png");
 P("chongnang", "Kem chống nắng Sahemul", "seal", 270, 135,"https://cdn.famitaa.net/storage/uploads/noidung/kem-chong-nang-sahemul-50g_00818.webp");
-P("chongnang", "Kem chống nắng Loreal", "test", 380, 190,"https://www.guardian.com.vn/media/catalog/product/cache/207e23213cf636ccdef205098cf3c8a3/3/0/3027053_5_.png");
 
 /* ---------- NỀN, LÓT & PHẤN ---------- */
 P("nen", "Kem nền BOM", "test", 526, 260,"https://www.guardian.com.vn/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/s/9/s997a8b07b4334a07b5446ff2fecaa834u_up78xgysmkwceqsi.png");
