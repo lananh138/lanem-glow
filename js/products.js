@@ -52,7 +52,6 @@ P("lamsach", "Nước tẩy trang Judydoll", "seal", 180, 90,"https://down-vn.im
 P("lamsach", "Nước tẩy trang Colorkey", "seal", 180, 90,"https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mpnkif3i4phccd.webp");
 P("lamsach", "Nước Tẩy Trang Freya Cosmos", "seal", 200, 100,"https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mtxkd79o0ohseb.webp");
 P("lamsach", "Sữa rửa mặt Cỏ Cây Hoa Lá", "seal", 294, 145,"https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mu4cttzuvtab79.webp");
-P("lamsach", "Sữa Rửa Mặt Cho Da Nhạy Cảm Eucerin", "seal", 230, 115,"https://cdn.hstatic.net/products/1000006063/eshop_2026_v3-25_63e190f68169479fb94ebdb86ca94847_1024x1024.jpg");
 P("lamsach", "Gel Rửa Mặt Sạch Thoáng Simple Purify", "seal", 230, 115,"https://www.guardian.com.vn/media/catalog/product/cache/207e23213cf636ccdef205098cf3c8a3/3/0/3032654.jpg");
 P("lamsach", "Sữa Rửa Mặt Cám Gạo", "seal", 180, 90,"https://down-vn.img.susercontent.com/file/vn-11134207-820l4-mjdxb3lfbj0n8f.webp");
 P("lamsach", "Sữa rửa mặt Sắc Ngọc Khang", "seal", 100, 50,"https://down-vn.img.susercontent.com/file/vn-11134207-7ras8-mcitrzjs615of5.webp");
