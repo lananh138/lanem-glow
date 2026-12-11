@@ -133,6 +133,7 @@ P("nen", "Cushion Hexze 3in1", "seal", 172, 86,"https://down-vn.img.susercontent
 P("nen", "Cushion About Cell", "seal", 320, 160,"https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mmtq3spovhtt13.webp");
 P("nen", "Cushion Hoa Tây tử có lõi thay thế", "seal",700, 350,"https://down-vn.img.susercontent.com/file/vn-11134207-820l4-mi4e7wuzuz2e3c.webp");
 P("nen", "Cushion Ages'20", "seal",550, 275,"https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mrtkjmiw1r7la6.webp");
+P("nen", "Phấn Nước Cushion Jung Saem Mool", "seal",780, 390,"https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-muvqcoqyvldw39.webp");
 P("nen", "Cushion Mooekiss", "seal", 250, 125,"https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mpc34c8c52iq0d.webp");
 P("nen", "Cushion Colorkey", "seal", 250, 125,"https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mnuajb17deyt7a.webp");
 P("nen", "Cushion CITRINE", "seal", 540, 270,"https://down-vn.img.susercontent.com/file/cn-11134207-820l4-mubyghvdut4xe7.webp");
@@ -215,6 +216,7 @@ P("khac", "Xịt tan nền Jung Saem Mool 55ml ", "seal", 480, 240,"https://bizw
 P("khac", "Xịt Khóa Trang Điểm Colorkey ", "seal", 160, 80,"https://www.guardian.com.vn/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/1/_/1_58_3.jpg");
 P("khac", "[PRAMY] Xịt Khoá Nền Makeup Artist Bản Bạc Khóa Chặt Lớp Trang Điểm", "seal", 320, 160,"https://down-vn.img.susercontent.com/file/sg-11134201-81zwl-mn6182117vgk43.webp");
 P("khac", "Mút đánh nền + cọ tán nền BLJ", "seal", 324, 150,"https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mop9ge5umjuqff.webp");
+P("khac", "Xịt mọc tóc Lab On Hair", "seal", 160, 80,"https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mr9nlv5ks4xu47.webp");
 P("khac", "Bộ cọ trang điểm Maange 14 cây", "seal", 180, 90,"https://down-vn.img.susercontent.com/file/vn-11134207-820l4-mibh5hsmnsw4f9.webp");
 P("khac", "Bộ cọ trang điểm Gu Việt", "seal", 440, 220,"https://bizweb.dktcdn.net/thumb/grande/100/348/157/products/nau-biaweb-ne-01.jpg?v=1749357245690");
 P("khac", "Nước hoa", "seal", 120, 60,"https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mrfop37uilmp94.webp");
