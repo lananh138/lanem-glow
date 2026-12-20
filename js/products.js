@@ -52,7 +52,6 @@ P("lamsach", "Nước tẩy trang Judydoll", "seal", 180, 90,"https://down-vn.im
 P("lamsach", "Nước tẩy trang Colorkey", "seal", 180, 90,"https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mpnkif3i4phccd.webp");
 P("lamsach", "Sữa rửa mặt Cỏ Cây Hoa Lá", "seal", 294, 145,"https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mu4cttzuvtab79.webp");
 P("lamsach", "Gel Rửa Mặt Sạch Thoáng Simple Purify", "seal", 230, 115,"https://www.guardian.com.vn/media/catalog/product/cache/207e23213cf636ccdef205098cf3c8a3/3/0/3032654.jpg");
-P("lamsach", "Sữa Rửa Mặt Cám Gạo", "seal", 180, 90,"https://down-vn.img.susercontent.com/file/vn-11134207-820l4-mjdxb3lfbj0n8f.webp");
 P("lamsach", "Sữa rửa mặt Sắc Ngọc Khang", "seal", 100, 50,"https://down-vn.img.susercontent.com/file/vn-11134207-7ras8-mcitrzjs615of5.webp");
 P("lamsach", "Sữa rửa mặt Colorkey", "seal", 129, 60,"https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mqzzd1hlj37q06.webp");
 P("lamsach", "Sáp tẩy trang M.Len Diary", "seal", 237, 118,"https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mqhakcy58vtae2.webp");
@@ -73,7 +72,6 @@ P("skincare", "Serum Timeless Vitamin B5 HA Cấp Ẩm Làm Dịu Và Phục H�
 P("skincare", "Serum phục hồi Chando (mới)", "seal", 1075, 500,"https://down-vn.img.susercontent.com/file/vn-11134201-7ra0g-m9qu3nz7iatgb8.webp");
 P("skincare", "Serum Innisfree", "seal", 620, 310,"https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mnw7hwkck9ad59@resize_w900_nl.webp");
 P("skincare", "Serum trị mụn Trioderma", "seal", 345, 170,"https://down-vn.img.susercontent.com/file/vn-11134207-820l4-mf7yagrvf30s38.webp");
-P("skincare", "Serum dưỡng sáng 377", "seal", 270, 140,"https://down-vn.img.susercontent.com/file/cf23f909c2a64867f932915f880bf91a.webp");
 P("skincare", "Serum dưỡng sáng Simple", "seal", 235, 115,"https://down-vn.img.susercontent.com/file/sg-11134275-82622-mjnzvj8mz9c2a7.webp");
 P("skincare", "Retinol Some By Mi", "test", 400, 200,"https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mokosp7yyih7a8.webp");
 P("skincare", "Kem dưỡng kép Retinol Some By Mi", "test", 420, 200,"https://down-vn.img.susercontent.com/file/sg-11134207-8259d-mgfvih01i1aka7.webp");
@@ -92,7 +90,6 @@ P("skincare", "Lotion dưỡng sáng 377", "seal", 300, 150,"https://down-vn.img
 
 /* ---------- CHỐNG NẮNG ---------- */
 P("chongnang", "Kem Chống Nắng Eucerin", "seal", 404, 200,"https://img.onelife.vn/yzhu-sUva24nfNzgyHVkSpwhvFn8LZDD8hq6f2NCFek/rs:fit:1350:1695:1/aHR0cHM6Ly9zdGF0aWMuanVuby52bi9jbXNpbWFnZS9wdWJsaWMvbWFjLWRpbmhfa2NuMDExXzFfMjAyNjA0MTYxNTI1MjEuanBlZw.webp");
-P("chongnang", "Kem Chống Nắng innisfree ", "seal", 420, 210,"https://down-vn.img.susercontent.com/file/vn-11134201-7ra0g-m8ppn0k0vkw236.webp");
 P("chongnang", "Bioré UV Aqua Rich", "seal", 200, 100,"https://biorevietnam.vn/wp-content/uploads/2023/08/2-1.png");
 P("chongnang", "Serum chống nắng La Roche-Posay", "test", 520, 250,"https://www.guardian.com.vn/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/l/a/larocheposay-product-sun-anthelios-uvair_serum_sunscreen-spf50_50ml-3337875932349-atf-pim-packshot_front.jpg");
 P("chongnang", "Gel Chống Nắng Màng Nước Dưỡng Ẩm Bioré Uv Aqua Rich Watery Gel SPF50+ PA++++", "seal", 260, 130,"https://www.guardian.com.vn/media/catalog/product/cache/207e23213cf636ccdef205098cf3c8a3/b/z/bzu_bzuguardian_vi_t_nam_19__3.png");
@@ -132,7 +129,6 @@ P("nen", "Cushion Hexze 3in1", "seal", 172, 86,"https://down-vn.img.susercontent
 P("nen", "Cushion About Cell", "seal", 320, 160,"https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mmtq3spovhtt13.webp");
 P("nen", "Cushion Hoa Tây tử có lõi thay thế", "seal",700, 350,"https://down-vn.img.susercontent.com/file/vn-11134207-820l4-mi4e7wuzuz2e3c.webp");
 P("nen", "Cushion Ages'20", "seal",550, 275,"https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mrtkjmiw1r7la6.webp");
-P("nen", "Phấn Nước Cushion Jung Saem Mool", "seal",780, 390,"https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-muvqcoqyvldw39.webp");
 P("nen", "Cushion Mooekiss", "seal", 250, 125,"https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mpc34c8c52iq0d.webp");
 P("nen", "Cushion Colorkey", "seal", 250, 125,"https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mnuajb17deyt7a.webp");
 P("nen", "Cushion CITRINE", "seal", 540, 270,"https://down-vn.img.susercontent.com/file/cn-11134207-820l4-mubyghvdut4xe7.webp");
@@ -172,7 +168,6 @@ P("ma", "Bảng khối Hoa Tây Tử", "test", 698, 348,"https://down-vn.img.sus
 P("ma", "Bảng khối Hexze", "test", 140, 70,"https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mqf2hugxfbbi8d.webp");
 P("ma", "Bảng khối Judydoll", "seal", 340, 170,"https://down-vn.img.susercontent.com/file/sg-11134201-823qr-molmbibldv5ub2.webp");
 P("ma", "Bút tạo khối Time Phoria ", "seal", 240, 120,"https://down-vn.img.susercontent.com/file/vn-11134207-820l4-mez5h48khz4a1f.webp");
-P("ma", "Kem Tạo Khối Bắt Sáng Hai Đầu MOOEKISS ", "seal", 140, 70,"https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mqhba56v9nupe2.webp");
 P("ma", "Bảng Tạo Khối & Highlight Đa Năng Out Of Office", "test", 300, 150,"https://down-vn.img.susercontent.com/file/vn-11134207-820l4-mj81j6bpwgea03.webp");
 P("ma", "Bảng trang điểm đa năng Menow", "seal", 220, 110,"https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mssjpteuwhs08d.webp");
 P("ma", "Bảng trang điểm đa năng JOOCYEE ", "test", 700, 340,"https://down-vn.img.susercontent.com/file/sg-11134201-825az-muyrccyoy8lgd6.webp");
@@ -209,17 +204,14 @@ P("son", "AZTK Son Thỏi Bóng Căng Bóng Mềm Môi", "seal", 129, 60,"https:
 P("son", "Chì Kẻ Viền Môi Lip Liner Pinkpunk", "seal", 129, 60,"https://down-vn.img.susercontent.com/file/vn-11134207-820l4-mih2m7rji1ojcb.webp");
 
 /* ---------- PHỤ KIỆN & KHÁC ---------- */
-P("khac", "Xịt khóa nền Mistine", "seal", 160, 80,"https://down-vn.img.susercontent.com/file/cn-11134207-820l4-mefdwelnwlj635.webp");
+P("khac", "Xịt khóa nền Mistine", "seal", 160, 80,"https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mvx313gmu61690@resize_w900_nl.webp");
 P("khac", "Xịt khóa nền JM Solution", "seal", 160, 80,"https://down-vn.img.susercontent.com/file/vn-11134207-7ras8-m2q8pjqayl8mbb.webp");
-P("khac", "Xịt tan nền Jung Saem Mool 55ml ", "seal", 480, 240,"https://bizweb.dktcdn.net/100/525/087/products/jsm.jpg?v=1792566622937");
 P("khac", "Xịt Khóa Trang Điểm Colorkey ", "seal", 160, 80,"https://www.guardian.com.vn/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/1/_/1_58_3.jpg");
 P("khac", "[PRAMY] Xịt Khoá Nền Makeup Artist Bản Bạc Khóa Chặt Lớp Trang Điểm", "seal", 320, 160,"https://down-vn.img.susercontent.com/file/sg-11134201-81zwl-mn6182117vgk43.webp");
 P("khac", "Mút đánh nền + cọ tán nền BLJ", "seal", 324, 150,"https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mop9ge5umjuqff.webp");
-P("khac", "Xịt mọc tóc Lab On Hair", "seal", 160, 80,"https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mr9nlv5ks4xu47.webp");
 P("khac", "Bộ cọ trang điểm Maange 14 cây", "seal", 180, 90,"https://down-vn.img.susercontent.com/file/vn-11134207-820l4-mibh5hsmnsw4f9.webp");
 P("khac", "Bộ cọ trang điểm Gu Việt", "seal", 440, 220,"https://bizweb.dktcdn.net/thumb/grande/100/348/157/products/nau-biaweb-ne-01.jpg?v=1749357245690");
 P("khac", "Nước hoa", "seal", 120, 60,"https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mrfop37uilmp94.webp");
 P("khac", "Sữa tắm Purité", "seal", 200, 100,"https://down-vn.img.susercontent.com/file/vn-11134207-7ra0g-m6pb5ruw10ewab.webp");
 P("khac", "Soap Rửa Cọ Trang Điểm BLJ", "seal", 130, 65,"https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mqvrwrjmvbwocc.webp");
-P("khac", "Muối tắm Baresoul", "seal", 232, 116,"https://down-vn.img.susercontent.com/file/vn-11134207-7ras8-m2nal91kgtdmd3.webp");
 P("khac", "Túi Bagsmart", "seal", 600, 300,"https://down-vn.img.susercontent.com/file/cn-11134207-820l4-mk0ng0ksnbwo5d.webp");
