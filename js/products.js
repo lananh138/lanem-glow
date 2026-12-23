@@ -90,6 +90,7 @@ P("skincare", "Lotion dưỡng sáng 377", "seal", 300, 150,"https://down-vn.img
 
 /* ---------- CHỐNG NẮNG ---------- */
 P("chongnang", "Kem Chống Nắng Eucerin", "seal", 404, 200,"https://img.onelife.vn/yzhu-sUva24nfNzgyHVkSpwhvFn8LZDD8hq6f2NCFek/rs:fit:1350:1695:1/aHR0cHM6Ly9zdGF0aWMuanVuby52bi9jbXNpbWFnZS9wdWJsaWMvbWFjLWRpbmhfa2NuMDExXzFfMjAyNjA0MTYxNTI1MjEuanBlZw.webp");
+P("chongnang", "Sữa Chống Nắng Bioré Nâng Tông Sáng Hồng 30ml", "seal", 100, 50,"https://xachtaynhat.net/wp-content/uploads/2026/10/sua-chong-nang-biore.jpg");
 P("chongnang", "Bioré UV Aqua Rich", "seal", 200, 100,"https://biorevietnam.vn/wp-content/uploads/2023/08/2-1.png");
 P("chongnang", "Serum chống nắng La Roche-Posay", "test", 520, 250,"https://www.guardian.com.vn/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/l/a/larocheposay-product-sun-anthelios-uvair_serum_sunscreen-spf50_50ml-3337875932349-atf-pim-packshot_front.jpg");
 P("chongnang", "Gel Chống Nắng Màng Nước Dưỡng Ẩm Bioré Uv Aqua Rich Watery Gel SPF50+ PA++++", "seal", 260, 130,"https://www.guardian.com.vn/media/catalog/product/cache/207e23213cf636ccdef205098cf3c8a3/b/z/bzu_bzuguardian_vi_t_nam_19__3.png");
@@ -123,6 +124,7 @@ P("nen", "Kem lót Mistine", "seal", 220, 110,"https://down-vn.img.susercontent.
 P("nen", "Kem lót FunnyElves", "seal", 340, 170,"https://down-vn.img.susercontent.com/file/cn-11134207-820l4-mmnhkchqgv7m02.webp");
 P("nen", "Kem lót Focallure", "seal", 160, 160,"https://down-vn.img.susercontent.com/file/cn-11134207-7ras8-m48oo18g5a8p45.webp");
 P("nen", "Che khuyết điểm Redchamber", "test", 800, 400,"https://down-vn.img.susercontent.com/file/cn-11134207-820l4-mtqgo7loqpl1bc.webp");
+P("nen", "Kem Che Khuyết Điểm CFB Dạng Lỏng Mịn Lì ", "test", 280, 140,"https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mv32967f239fd0@resize_w450_nl.webp");
 P("nen", "Che khuyết điểm đa năng 5 màu Mooekiss", "test", 186, 93,"https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-msy2doszd2bofa.webp");
 P("nen", "Cushion Carslan", "seal", 430, 215,"https://down-vn.img.susercontent.com/file/cn-11134207-820l4-mts9fl5ipwqq41.webp");
 P("nen", "Cushion Hexze 3in1", "seal", 172, 86,"https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mqiw3tv1b5zi31.webp");
@@ -140,6 +142,8 @@ P("nen", "Phấn Phủ Nén Thỏ Menow Rabbit Compact Powder", "test", 200, 100
 P("nen", "Phấn phủ JMCY", "seal", 80, 40,"https://down-vn.img.susercontent.com/file/cn-11134207-820l4-mum1u6pgl4w1fc.webp");
 P("nen", "Phấn phủ Judydoll", "test", 180, 90,"https://down-vn.img.susercontent.com/file/sg-11134201-825az-muop68xu47bed1.webp");
 P("nen", "Phấn Nén MURMURMUSE", "test", 260, 130,"https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-munag2srqo7ad4.webp");
+P("nen", "KATO Phấn Phủ", "seal", 260, 130,"https://down-vn.img.susercontent.com/file/sg-11134201-7rdyk-mcu51tomhw0eb0.webp");
+P("nen", "Phấn Phủ Phấn Nén Kiềm Dầu CARSLAN", "seal", 370, 185,"https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mvsbms1gtkau1d.webp");
 P("nen", "Phấn phủ Colorkey", "seal", 290, 145,"https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mlhs6fwwp8njcb.webp");
 P("nen", "Phấn phủ Meiking", "seal", 250, 125,"https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mt4mvfxz32tmcc.webp");
 P("nen", "Phấn Phủ Bột Ngọc Trai Trang Điểm, Dưỡng Da Mịn Màng Phấn Nụ Hoàng Cung 5g", "seal", 200, 100,"https://down-vn.img.susercontent.com/file/vn-11134207-7ra0g-m7w1bwl1zdda48.webp");
