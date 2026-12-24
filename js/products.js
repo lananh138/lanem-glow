@@ -53,6 +53,7 @@ P("lamsach", "Nước tẩy trang Colorkey", "seal", 180, 90,"https://down-vn.im
 P("lamsach", "Sữa rửa mặt Cỏ Cây Hoa Lá", "seal", 294, 145,"https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mu4cttzuvtab79.webp");
 P("lamsach", "Gel Rửa Mặt Sạch Thoáng Simple Purify", "seal", 230, 115,"https://www.guardian.com.vn/media/catalog/product/cache/207e23213cf636ccdef205098cf3c8a3/3/0/3032654.jpg");
 P("lamsach", "Sữa rửa mặt Sắc Ngọc Khang", "seal", 100, 50,"https://down-vn.img.susercontent.com/file/vn-11134207-7ras8-mcitrzjs615of5.webp");
+P("lamsach", "Sữa Rửa Mặt KEYSHU", "seal", 100, 50,"https://down-vn.img.susercontent.com/file/sg-11134201-8258n-mwqp6jum3668d5.webp");
 P("lamsach", "Sữa rửa mặt Colorkey", "seal", 129, 60,"https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mqzzd1hlj37q06.webp");
 P("lamsach", "Sáp tẩy trang M.Len Diary", "seal", 237, 118,"https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mqhakcy58vtae2.webp");
 P("lamsach", "Sáp tẩy trang Ucanbe", "seal", 180, 90,"https://down-vn.img.susercontent.com/file/vn-11134207-820l4-mfpbgqpn9oncd3.webp");
@@ -61,6 +62,7 @@ P("lamsach", "Sáp tẩy trang Ositree", "seal", 225, 112,"https://down-vn.img.s
 /* ---------- SKINCARE ---------- */
 P("skincare", "Kem trị mụn Trioderma", "seal", 190, 95, "https://down-vn.img.susercontent.com/file/vn-11134207-820l4-mhkql1vwf18oab.webp");
 P("skincare", "Gel Chấm Mụn DermaX ", "seal", 180, 90, "https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-muu1yexrkdft2a.webp");
+P("skincare", "Bigsize - Mặt nạ nghệ Hưng Yên Cocoon", "seal", 340, 150, "https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mwtqxlxd5sef1c.webp");
 P("skincare", "Toner pad Medicube", "seal", 700, 300,"https://down-vn.img.susercontent.com/file/sg-11134201-824gm-mfnuyadcqosub7.webp");
 P("skincare", "Toner pad Medicube PDRN", "seal", 700, 300,"https://down-vn.img.susercontent.com/file/vn-11134207-7ra0g-m92izyaczdke87@resize_w900_nl.webp");
 P("skincare", "Toner Sơn Đòong", "seal", 200, 100,"https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mtt349ft7uo8c1.webp");
@@ -70,6 +72,7 @@ P("skincare", "Serum dưỡng sáng mờ thâm Repiel", "seal", 380, 190,"https:
 P("skincare", "Serum dưỡng ẩm sáng da Abib", "seal", 420, 210,"https://www.guardian.com.vn/media/catalog/product/cache/207e23213cf636ccdef205098cf3c8a3/c/o/copy_of_h_nh_nh_listing_5__10.png");
 P("skincare", "Serum Timeless Vitamin B5 HA Cấp Ẩm Làm Dịu Và Phục Hồi Da", "seal", 420, 210,"https://down-vn.img.susercontent.com/file/sg-11134201-822zv-mhvuf4f1jdhi5c.webp");
 P("skincare", "Serum phục hồi Chando (mới)", "seal", 1075, 500,"https://down-vn.img.susercontent.com/file/vn-11134201-7ra0g-m9qu3nz7iatgb8.webp");
+P("skincare", "Serum Angel Liquid Glutathione Niacinamide CICA Ampoule Hỗ Trợ Dưỡng Trắng Da 45ml", "seal", 569, 278,"https://down-vn.img.susercontent.com/file/vn-11134201-81ztc-msxg6prbcao0ae.webp");
 P("skincare", "Serum Innisfree", "seal", 620, 310,"https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mnw7hwkck9ad59@resize_w900_nl.webp");
 P("skincare", "Serum trị mụn Trioderma", "seal", 345, 170,"https://down-vn.img.susercontent.com/file/vn-11134207-820l4-mf7yagrvf30s38.webp");
 P("skincare", "Serum dưỡng sáng Simple", "seal", 235, 115,"https://down-vn.img.susercontent.com/file/sg-11134275-82622-mjnzvj8mz9c2a7.webp");
@@ -79,14 +82,13 @@ P("skincare", "Kem mắt Retinol Some By Mi", "test", 400, 200,"https://down-vn.
 P("skincare", "Tinh chất Retinol 0.3% Candid", "seal", 1120, 500,"https://down-vn.img.susercontent.com/file/vn-11134207-7ras8-mb4sbhcgixg7c3.webp");
 P("skincare", "Kem dưỡng sáng da chống nắng Olay", "test", 750, 350,"https://www.guardian.com.vn/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/3/0/3031663_1_.png");
 P("skincare", "Kem dưỡng Dr.Pong", "seal", 150, 75,"https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mrfa32qazev8d0.webp");
-P("skincare", "Kem phục hồi da tổn thương và ngăn ngừa sẹo Bioderma Cicabio Crème+", "seal", 395, 194,"https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mtqe4ul8543r0b.webp");
 P("skincare", "Kem băng trà xanh Innisfree", "seal", 570, 270,"https://down-vn.img.susercontent.com/file/sg-11134275-824jg-mf20uk74a87g6f.webp");
 P("skincare", "Kem dưỡng mochi Garnier", "test", 193, 96,"https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mncqr0txb5z6e0.webp");
 P("skincare", "Kem dưỡng ẩm phục hồi Candid B5 Cica Repair", "seal", 940, 450,"https://down-vn.img.susercontent.com/file/vn-11134207-820l4-mi9mdtkuegas36.webp");
 P("skincare", "Kem dưỡng Cerave cho da khô 50ml", "test", 250, 125,"https://down-vn.img.susercontent.com/file/vn-11134201-7ra0g-m7fvisi6vkrc6b.webp");
 P("skincare", "Kem Dưỡng Eucerin Giúp Làm Giảm Dầu", "test", 560, 270,"https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mqvde862w5xc8e.webp");
-P("skincare", "Kem dưỡng Olay", "seal", 179, 89,"https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mr1si0p1fais2f.webp");
 P("skincare", "Lotion dưỡng sáng 377", "seal", 300, 150,"https://down-vn.img.susercontent.com/file/cn-11134207-820l4-moxk0jmekzrj91.webp");
+P("skincare", "Sữa Dưỡng Thể NIVEA Extra Bright Dưỡng Da Sáng Mịn", "seal", 140, 70,"https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mqfq48pfbcp85e.webp");
 
 /* ---------- CHỐNG NẮNG ---------- */
 P("chongnang", "Kem Chống Nắng Eucerin", "seal", 404, 200,"https://img.onelife.vn/yzhu-sUva24nfNzgyHVkSpwhvFn8LZDD8hq6f2NCFek/rs:fit:1350:1695:1/aHR0cHM6Ly9zdGF0aWMuanVuby52bi9jbXNpbWFnZS9wdWJsaWMvbWFjLWRpbmhfa2NuMDExXzFfMjAyNjA0MTYxNTI1MjEuanBlZw.webp");
@@ -107,7 +109,6 @@ P("chongnang", "Kem chống nắng Sahemul", "seal", 270, 135,"https://cdn.famit
 P("nen", "Kem nền BOM", "test", 526, 260,"https://www.guardian.com.vn/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/s/9/s997a8b07b4334a07b5446ff2fecaa834u_up78xgysmkwceqsi.png");
 P("nen", "Kem nền Hexze", "seal", 164, 82,"https://down-vn.img.susercontent.com/file/vn-11134207-820l4-mglshdv7rmyyb2.webp");
 P("nen", "Kem nền Mistine", "seal", 250, 125,"https://down-vn.img.susercontent.com/file/sg-11134201-7rd3k-ltyvlqyb3eupaf.webp");
-P("nen", "Kem nền Dopi", "seal", 220, 110,"https://www.guardian.com.vn/media/catalog/product/cache/207e23213cf636ccdef205098cf3c8a3/b/a/backshot_1.jpg");
 P("nen", "Kem nền Ucanbe", "seal", 189, 94,"https://down-vn.img.susercontent.com/file/cn-11134207-820l4-mj0qyhmgfw1tbf.webp");
 P("nen", "Kem nền Kate", "test", 280, 140,"https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mk1qu8qwzf9e67.webp");
 P("nen", "Kem nền Carslan", "seal", 324, 162,"https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mtsz0vo7zimgf0.webp");
@@ -124,7 +125,6 @@ P("nen", "Kem lót Mistine", "seal", 220, 110,"https://down-vn.img.susercontent.
 P("nen", "Kem lót FunnyElves", "seal", 340, 170,"https://down-vn.img.susercontent.com/file/cn-11134207-820l4-mmnhkchqgv7m02.webp");
 P("nen", "Kem lót Focallure", "seal", 160, 160,"https://down-vn.img.susercontent.com/file/cn-11134207-7ras8-m48oo18g5a8p45.webp");
 P("nen", "Che khuyết điểm Redchamber", "test", 800, 400,"https://down-vn.img.susercontent.com/file/cn-11134207-820l4-mtqgo7loqpl1bc.webp");
-P("nen", "Kem Che Khuyết Điểm CFB Dạng Lỏng Mịn Lì ", "test", 280, 140,"https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mv32967f239fd0@resize_w450_nl.webp");
 P("nen", "Che khuyết điểm đa năng 5 màu Mooekiss", "test", 186, 93,"https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-msy2doszd2bofa.webp");
 P("nen", "Cushion Carslan", "seal", 430, 215,"https://down-vn.img.susercontent.com/file/cn-11134207-820l4-mts9fl5ipwqq41.webp");
 P("nen", "Cushion Hexze 3in1", "seal", 172, 86,"https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mqiw3tv1b5zi31.webp");
@@ -210,6 +210,7 @@ P("son", "Chì Kẻ Viền Môi Lip Liner Pinkpunk", "seal", 129, 60,"https://do
 /* ---------- PHỤ KIỆN & KHÁC ---------- */
 P("khac", "Xịt khóa nền Mistine", "seal", 160, 80,"https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mvx313gmu61690@resize_w900_nl.webp");
 P("khac", "Xịt khóa nền JM Solution", "seal", 160, 80,"https://down-vn.img.susercontent.com/file/vn-11134207-7ras8-m2q8pjqayl8mbb.webp");
+P("khac", "Xịt khoá nền Sea Makeup Setting Spray ", "seal", 180, 90,"https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mtts3n3kk3ra37.webp");
 P("khac", "Xịt Khóa Trang Điểm Colorkey ", "seal", 160, 80,"https://www.guardian.com.vn/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/1/_/1_58_3.jpg");
 P("khac", "[PRAMY] Xịt Khoá Nền Makeup Artist Bản Bạc Khóa Chặt Lớp Trang Điểm", "seal", 320, 160,"https://down-vn.img.susercontent.com/file/sg-11134201-81zwl-mn6182117vgk43.webp");
 P("khac", "Mút đánh nền + cọ tán nền BLJ", "seal", 324, 150,"https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mop9ge5umjuqff.webp");
