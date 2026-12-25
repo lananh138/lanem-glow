@@ -62,14 +62,12 @@ P("lamsach", "Sáp tẩy trang Ositree", "seal", 225, 112,"https://down-vn.img.s
 /* ---------- SKINCARE ---------- */
 P("skincare", "Kem trị mụn Trioderma", "seal", 190, 95, "https://down-vn.img.susercontent.com/file/vn-11134207-820l4-mhkql1vwf18oab.webp");
 P("skincare", "Gel Chấm Mụn DermaX ", "seal", 180, 90, "https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-muu1yexrkdft2a.webp");
-P("skincare", "Bigsize - Mặt nạ nghệ Hưng Yên Cocoon", "seal", 340, 150, "https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mwtqxlxd5sef1c.webp");
 P("skincare", "Toner pad Medicube", "seal", 700, 300,"https://down-vn.img.susercontent.com/file/sg-11134201-824gm-mfnuyadcqosub7.webp");
 P("skincare", "Toner pad Medicube PDRN", "seal", 700, 300,"https://down-vn.img.susercontent.com/file/vn-11134207-7ra0g-m92izyaczdke87@resize_w900_nl.webp");
 P("skincare", "Toner Sơn Đòong", "seal", 200, 100,"https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mtt349ft7uo8c1.webp");
 P("skincare", "Toner pad Abib", "seal", 460, 230,"https://down-vn.img.susercontent.com/file/vn-11134207-7ra0g-ma1371zk1qbm9d.webp");
 P("skincare", "Serum Chống Lão Hóa giúp Dưỡng Ẩm Kans", "seal", 340, 170,"https://down-vn.img.susercontent.com/file/sg-11134201-8258m-murbccpkvtole8.webp");
 P("skincare", "Serum dưỡng sáng mờ thâm Repiel", "seal", 380, 190,"https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mu4bdh6zyxaf3c.webp");
-P("skincare", "Serum dưỡng ẩm sáng da Abib", "seal", 420, 210,"https://www.guardian.com.vn/media/catalog/product/cache/207e23213cf636ccdef205098cf3c8a3/c/o/copy_of_h_nh_nh_listing_5__10.png");
 P("skincare", "Serum Timeless Vitamin B5 HA Cấp Ẩm Làm Dịu Và Phục Hồi Da", "seal", 420, 210,"https://down-vn.img.susercontent.com/file/sg-11134201-822zv-mhvuf4f1jdhi5c.webp");
 P("skincare", "Serum phục hồi Chando (mới)", "seal", 1075, 500,"https://down-vn.img.susercontent.com/file/vn-11134201-7ra0g-m9qu3nz7iatgb8.webp");
 P("skincare", "Serum Angel Liquid Glutathione Niacinamide CICA Ampoule Hỗ Trợ Dưỡng Trắng Da 45ml", "seal", 569, 278,"https://down-vn.img.susercontent.com/file/vn-11134201-81ztc-msxg6prbcao0ae.webp");
